@@ -76,9 +76,3 @@
     <img src="https://img.shields.io/badge/View%20my%20full%20GitHub%20profile-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </div>
-
----
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7FF&center=true&vCenter=true&width=435&lines=Thanks+for+visiting!;Feel+free+to+connect+%F0%9F%98%8A" alt="Typing SVG" />
-</div>
